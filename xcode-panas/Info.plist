@@ -6,5 +6,13 @@
 	<array>
 		<string>remote-notification</string>
 	</array>
+	<key>PANAS_LOGO_URL</key>
+	<string>https://example.com/logo</string>
+	<key>PANAS_WEBSITE_URL</key>
+	<string>https://example.com</string>
+	<key>PANAS_TOKEN_URL</key>
+	<string>https://example.com/token</string>
+	<key>PANAS_TELEGRAM_URL</key>
+	<string>https://t.me/example</string>
 </dict>
 </plist>

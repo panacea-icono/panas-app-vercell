@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    { "source": "/token/:path*", "destination": "https://token.panas.app/:path*" },
+    { "source": "/fibonacci/:path*", "destination": "https://fibonacci.panas.app/:path*" },
+    { "source": "/vaser/:path*", "destination": "https://vaser.panas.app/:path*" },
+    { "source": "/casares/:path*", "destination": "https://casares.panas.app/:path*" },
+    { "source": "/assets/:path*", "destination": "https://assets.panas.app/:path*" },
+    { "source": "/p2p2/:path*", "destination": "https://p2p2.panas.app/:path*" },
+    { "source": "/games/:path*", "destination": "https://games.panas.app/:path*" },
+    { "source": "/shop/:path*", "destination": "https://shop.panas.app/:path*" },
+    { "source": "/kuchiuyas/:path*", "destination": "https://kuchiuyas.panas.app/:path*" }
+  ]
+}
