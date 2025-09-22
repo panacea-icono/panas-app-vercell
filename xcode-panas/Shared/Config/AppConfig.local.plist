@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_BASE_ASSETS</key>
+	<string>https://backend-developer-d160b40c29bc.herokuapp.com</string>
+	<key>API_BASE_TOKEN</key>
+	<string>https://api-panacea-638dc550fab6.herokuapp.com</string>
+	<key>API_TIMEOUT</key>
+	<integer>20</integer>
+</dict>
+</plist>
