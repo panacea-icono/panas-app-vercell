@@ -51,4 +51,4 @@ struct HomeView: View {
 	}
 }
 
-extension URL: Identifiable { public var id: String { absoluteString } }
+extension URL: @retroactive Identifiable { public var id: String { absoluteString } }
